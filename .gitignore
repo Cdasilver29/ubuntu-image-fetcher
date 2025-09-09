@@ -1,0 +1,9 @@
+### **4.3 Create `.gitignore`:**
+```bash
+# Create .gitignore file with this content:
+__pycache__/
+*.pyc
+venv/
+.env
+Fetched_Images/
+.DS_Store
